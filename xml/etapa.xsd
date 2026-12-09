@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+ targetNamespace="http://www.uniovi.es" xmlns="http://www.uniovi.es"
+ elementFormDefault="qualified" attributeFormDefault="unqualified">
+
+ <xs:simpleType name="etapaNumeroType"><xs:restriction base="xs:positiveInteger"><xs:minInclusive value="1"/><xs:maxInclusive value="21"/></xs:restriction></xs:simpleType>
+ <xs:simpleType name="decimalPositivoType"><xs:restriction base="xs:decimal"><xs:minInclusive value="0"/></xs:restriction></xs:simpleType>
+ <xs:simpleType name="latitudType"><xs:restriction base="xs:decimal"><xs:minInclusive value="-90"/><xs:maxInclusive value="90"/></xs:restriction></xs:simpleType>
+ <xs:simpleType name="longitudGeoType"><xs:restriction base="xs:decimal"><xs:minInclusive value="-180"/><xs:maxInclusive value="180"/></xs:restriction></xs:simpleType>
+ <xs:simpleType name="horaType"><xs:restriction base="xs:string"><xs:pattern value="[0-9]{2,3}:[0-5][0-9]:[0-5][0-9]"/></xs:restriction></xs:simpleType>
+
+ <xs:complexType name="medidaDecimalType"><xs:simpleContent><xs:extension base="xs:decimal"><xs:attribute name="unidad" type="xs:string" use="required"/></xs:extension></xs:simpleContent></xs:complexType>
+ <xs:complexType name="medidaEnteraType"><xs:simpleContent><xs:extension base="xs:integer"><xs:attribute name="unidad" type="xs:string" use="required"/></xs:extension></xs:simpleContent></xs:complexType>
+ <xs:complexType name="longitudGeoConUnidadType"><xs:simpleContent><xs:extension base="longitudGeoType"><xs:attribute name="unidad" type="xs:string" use="required"/></xs:extension></xs:simpleContent></xs:complexType>
+ <xs:complexType name="latitudConUnidadType"><xs:simpleContent><xs:extension base="latitudType"><xs:attribute name="unidad" type="xs:string" use="required"/></xs:extension></xs:simpleContent></xs:complexType>
+
+ <xs:complexType name="coordenadasType"><xs:sequence><xs:element name="longitud" type="longitudGeoConUnidadType"/><xs:element name="latitud" type="latitudConUnidadType"/><xs:element name="altitud" type="medidaDecimalType"/></xs:sequence></xs:complexType>
+ <xs:complexType name="puntoEtapaType"><xs:sequence><xs:element name="lugar" type="xs:string"/><xs:element name="coordenadas" type="coordenadasType"/></xs:sequence></xs:complexType>
+ <xs:complexType name="puertoType"><xs:sequence><xs:element name="nombre" type="xs:string"/><xs:element name="coordenadas" type="coordenadasType"/><xs:element name="distancia" type="medidaDecimalType"/><xs:element name="desnivel" type="medidaEnteraType"/><xs:element name="ascenso" type="medidaDecimalType"/><xs:element name="pendienteMedia" type="medidaDecimalType"/></xs:sequence><xs:attribute name="categoria" use="required"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="especial"/><xs:enumeration value="1a"/><xs:enumeration value="2a"/><xs:enumeration value="3a"/><xs:enumeration value="bonificado"/></xs:restriction></xs:simpleType></xs:attribute></xs:complexType>
+ <xs:complexType name="sprintType"><xs:sequence><xs:element name="nombre" type="xs:string"/><xs:element name="coordenadas" type="coordenadasType"/><xs:element name="distancia" type="medidaDecimalType"/></xs:sequence><xs:attribute name="tipo" use="required"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="intermedio"/><xs:enumeration value="bonificado"/><xs:enumeration value="intermedio_bonificado"/></xs:restriction></xs:simpleType></xs:attribute></xs:complexType>
+ <xs:complexType name="puntoAnonimoType"><xs:sequence><xs:element name="longitud" type="longitudGeoConUnidadType"/><xs:element name="latitud" type="latitudConUnidadType"/><xs:element name="altitud" type="medidaDecimalType"/><xs:element name="distancia" type="medidaDecimalType"/></xs:sequence></xs:complexType>
+ <xs:complexType name="corredorType"><xs:sequence><xs:element name="nombre" type="xs:string"/><xs:element name="equipo" type="xs:string"/><xs:element name="tiempo" type="horaType"/><xs:element name="diferencia" type="horaType"/></xs:sequence><xs:attribute name="puesto" use="required"><xs:simpleType><xs:restriction base="xs:positiveInteger"><xs:minInclusive value="1"/><xs:maxInclusive value="3"/></xs:restriction></xs:simpleType></xs:attribute></xs:complexType>
+ <xs:complexType name="equipoClasificadoType"><xs:sequence><xs:element name="nombre" type="xs:string"/><xs:element name="tiempo" type="horaType"/><xs:element name="diferencia" type="horaType"/></xs:sequence><xs:attribute name="puesto" type="xs:positiveInteger" use="required"/></xs:complexType>
+
+ <xs:element name="etapa"><xs:complexType><xs:sequence>
+  <xs:element name="nombre" type="xs:string"/>
+  <xs:element name="longitud" type="medidaDecimalType"/>
+  <xs:element name="fecha" type="xs:date"/>
+  <xs:element name="tiempoGanador" type="horaType"/>
+  <xs:element name="velocidadMedia" type="medidaDecimalType"/>
+  <xs:element name="desnivel" type="medidaEnteraType"/>
+  <xs:element name="salida" type="puntoEtapaType"/><xs:element name="meta" type="puntoEtapaType"/>
+  <xs:element name="tipo"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="Llana"/><xs:enumeration value="Montaña"/><xs:enumeration value="Media montaña"/><xs:enumeration value="Ondulada"/><xs:enumeration value="Contrarreloj individual"/><xs:enumeration value="Contrarreloj por equipos"/></xs:restriction></xs:simpleType></xs:element>
+  <xs:element name="bibliografia"><xs:complexType><xs:sequence><xs:element name="referencia" type="xs:anyURI" minOccurs="3" maxOccurs="unbounded"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="fotografias"><xs:complexType><xs:sequence><xs:element name="foto" type="xs:string" minOccurs="1" maxOccurs="5"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="videos"><xs:complexType><xs:sequence><xs:element name="video" type="xs:string" minOccurs="1" maxOccurs="3"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="podcasts"><xs:complexType><xs:sequence><xs:element name="podcast" type="xs:string" minOccurs="1" maxOccurs="3"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="hitos"><xs:complexType><xs:sequence><xs:element name="puerto" type="puertoType" minOccurs="0" maxOccurs="unbounded"/><xs:element name="sprint" type="sprintType" minOccurs="0" maxOccurs="unbounded"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="puntosAnonimos"><xs:complexType><xs:sequence><xs:element name="puntoAnonimo" type="puntoAnonimoType" minOccurs="1" maxOccurs="30"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="clasificacionEtapa"><xs:complexType><xs:sequence><xs:element name="corredor" type="corredorType" minOccurs="3" maxOccurs="3"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="clasificacionGeneral"><xs:complexType><xs:sequence><xs:element name="corredor" type="corredorType" minOccurs="3" maxOccurs="3"/></xs:sequence></xs:complexType></xs:element>
+  <xs:element name="clasificacionEquipos"><xs:complexType><xs:sequence><xs:element name="equipoClasificado" type="equipoClasificadoType" minOccurs="3" maxOccurs="3"/></xs:sequence></xs:complexType></xs:element>
+ </xs:sequence><xs:attribute name="numero" type="etapaNumeroType" use="required"/></xs:complexType></xs:element>
+</xs:schema>

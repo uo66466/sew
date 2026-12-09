@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.uniovi.es etapa.xsd"
+       numero="2">
+  <nombre>Mónaco - Manosque</nombre>
+  <longitud unidad="km">202.1</longitud>
+  <fecha>2026-08-23</fecha>
+  <tiempoGanador>04:47:47</tiempoGanador>
+  <velocidadMedia unidad="km/h">44.867</velocidadMedia>
+  <desnivel unidad="m">3020</desnivel>
+  <salida>
+    <lugar>Mónaco</lugar>
+    <coordenadas>
+      <longitud unidad="grados">7.422750</longitud>
+      <latitud unidad="grados">43.732417</latitud>
+      <altitud unidad="m">22</altitud>
+    </coordenadas>
+  </salida>
+  <meta>
+    <lugar>Manosque</lugar>
+    <coordenadas>
+      <longitud unidad="grados">5.779167</longitud>
+      <latitud unidad="grados">43.839694</latitud>
+      <altitud unidad="m">416</altitud>
+    </coordenadas>
+  </meta>
+  <tipo>Ondulada</tipo>
+  <bibliografia>
+    <referencia>https://www.visitmonaco.com</referencia>
+    <referencia>https://www.gouv.mc</referencia>
+    <referencia>https://www.tourisme-manosque.fr</referencia>
+  </bibliografia>
+  <fotografias>
+    <foto>../multimedia/Etapa2-Salida.jfif</foto>
+    <foto>../multimedia/Etapa2Mitad.jfif</foto>
+    <foto>../multimedia/Etapa2-Meta.jfif</foto>
+  </fotografias>
+  <videos>
+    <video>../multimedia/Last Km - Stage 2 _ La Vuelta 26.mp4</video>
+  </videos>
+  <podcasts>
+    <podcast>../multimedia/audio.mp3</podcast>
+  </podcasts>
+  <hitos>
+    <puerto categoria="3a">
+      <nombre>Alto Châteauneuf-Grasse</nombre>
+      <coordenadas>
+        <longitud unidad="grados">6.975600</longitud>
+        <latitud unidad="grados">43.675800</latitud>
+        <altitud unidad="m">407</altitud>
+      </coordenadas>
+      <distancia unidad="km">32.3</distancia>
+      <desnivel unidad="m">374</desnivel>
+      <ascenso unidad="km">12.8</ascenso>
+      <pendienteMedia unidad="porcentaje">2.9</pendienteMedia>
+    </puerto>
+    <puerto categoria="3a">
+      <nombre>Col de Saint-Andrieu</nombre>
+      <coordenadas>
+        <longitud unidad="grados">6.474500</longitud>
+        <latitud unidad="grados">43.588600</latitud>
+        <altitud unidad="m">508</altitud>
+      </coordenadas>
+      <distancia unidad="km">92.4</distancia>
+      <desnivel unidad="m">227</desnivel>
+      <ascenso unidad="km">4.7</ascenso>
+      <pendienteMedia unidad="porcentaje">4.8</pendienteMedia>
+    </puerto>
+    <sprint tipo="intermedio_bonificado">
+      <nombre>Gréoux-les-Bains</nombre>
+      <coordenadas>
+        <longitud unidad="grados">5.883510</longitud>
+        <latitud unidad="grados">43.758440</latitud>
+        <altitud unidad="m">328</altitud>
+      </coordenadas>
+      <distancia unidad="km">166.2</distancia>
+    </sprint>
+  </hitos>
+  <puntosAnonimos>
+    <puntoAnonimo>
+      <longitud unidad="grados">6.80</longitud>
+      <latitud unidad="grados">43.75</latitud>
+      <altitud unidad="m">220</altitud>
+      <distancia unidad="km">50</distancia>
+    </puntoAnonimo>
+    <puntoAnonimo>
+      <longitud unidad="grados">6.40</longitud>
+      <latitud unidad="grados">43.84</latitud>
+      <altitud unidad="m">480</altitud>
+      <distancia unidad="km">100</distancia>
+    </puntoAnonimo>
+    <puntoAnonimo>
+      <longitud unidad="grados">5.95</longitud>
+      <latitud unidad="grados">43.88</latitud>
+      <altitud unidad="m">380</altitud>
+      <distancia unidad="km">150</distancia>
+    </puntoAnonimo>
+  </puntosAnonimos>
+  <clasificacionEtapa>
+    <corredor puesto="1"><nombre>J. Brennan</nombre><equipo>TEAM VISMA | LEASE A BIKE</equipo><tiempo>04:47:47</tiempo><diferencia>00:00:00</diferencia></corredor>
+    <corredor puesto="2"><nombre>P. Miquel Delgado</nombre><equipo>BAHRAIN VICTORIOUS</equipo><tiempo>04:47:47</tiempo><diferencia>00:00:00</diferencia></corredor>
+    <corredor puesto="3"><nombre>T. Pogacar</nombre><equipo>UAE TEAM EMIRATES XRG</equipo><tiempo>04:47:47</tiempo><diferencia>00:00:00</diferencia></corredor>
+  </clasificacionEtapa>
+  <clasificacionGeneral>
+    <corredor puesto="1"><nombre>T. Pogacar</nombre><equipo>UAE TEAM EMIRATES XRG</equipo><tiempo>04:58:40</tiempo><diferencia>00:00:00</diferencia></corredor>
+    <corredor puesto="2"><nombre>W. Van Aert</nombre><equipo>TEAM VISMA | LEASE A BIKE</equipo><tiempo>04:58:49</tiempo><diferencia>00:00:09</diferencia></corredor>
+    <corredor puesto="3"><nombre>J. Brennan</nombre><equipo>TEAM VISMA | LEASE A BIKE</equipo><tiempo>04:58:50</tiempo><diferencia>00:00:10</diferencia></corredor>
+  </clasificacionGeneral>
+  <clasificacionEquipos>
+    <equipoClasificado puesto="1"><nombre>DECATHLON CMA CGM TEAM</nombre><tiempo>222:25:14</tiempo><diferencia>00:00:00</diferencia></equipoClasificado>
+    <equipoClasificado puesto="2"><nombre>XDS ASTANA TEAM</nombre><tiempo>223:03:14</tiempo><diferencia>00:38:00</diferencia></equipoClasificado>
+    <equipoClasificado puesto="3"><nombre>BAHRAIN VICTORIOUS</nombre><tiempo>223:20:00</tiempo><diferencia>00:54:46</diferencia></equipoClasificado>
+  </clasificacionEquipos>
+</etapa>

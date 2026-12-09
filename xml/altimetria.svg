@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" version="1.1">
+    <rect x="0" y="0" width="1200" height="650" fill="#ffffff" />
+    <text x="600.0" y="38" text-anchor="middle" font-size="25" font-weight="bold" fill="#17202a">Altimetria de la etapa 2: Mónaco - Manosque</text>
+    <text x="600.0" y="65" text-anchor="middle" font-size="14" fill="#566573">Longitud total: 202.1 km</text>
+    <g id="ejes">
+        <line x1="95" y1="550.00" x2="1145" y2="550.00" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="555.00" text-anchor="end" font-size="14" fill="#34495e">0 m</text>
+        <line x1="95" y1="484.29" x2="1145" y2="484.29" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="489.29" text-anchor="end" font-size="14" fill="#34495e">100 m</text>
+        <line x1="95" y1="418.57" x2="1145" y2="418.57" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="423.57" text-anchor="end" font-size="14" fill="#34495e">200 m</text>
+        <line x1="95" y1="352.86" x2="1145" y2="352.86" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="357.86" text-anchor="end" font-size="14" fill="#34495e">300 m</text>
+        <line x1="95" y1="287.14" x2="1145" y2="287.14" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="292.14" text-anchor="end" font-size="14" fill="#34495e">400 m</text>
+        <line x1="95" y1="221.43" x2="1145" y2="221.43" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="226.43" text-anchor="end" font-size="14" fill="#34495e">500 m</text>
+        <line x1="95" y1="155.71" x2="1145" y2="155.71" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="160.71" text-anchor="end" font-size="14" fill="#34495e">600 m</text>
+        <line x1="95" y1="90.00" x2="1145" y2="90.00" stroke="#d9e2e8" stroke-width="1" />
+        <text x="83" y="95.00" text-anchor="end" font-size="14" fill="#34495e">700 m</text>
+        <line x1="95.00" y1="90" x2="95.00" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="95.00" y="577" text-anchor="middle" font-size="14" fill="#34495e">0 km</text>
+        <line x1="224.89" y1="90" x2="224.89" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="224.89" y="577" text-anchor="middle" font-size="14" fill="#34495e">25 km</text>
+        <line x1="354.77" y1="90" x2="354.77" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="354.77" y="577" text-anchor="middle" font-size="14" fill="#34495e">50 km</text>
+        <line x1="484.66" y1="90" x2="484.66" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="484.66" y="577" text-anchor="middle" font-size="14" fill="#34495e">75 km</text>
+        <line x1="614.54" y1="90" x2="614.54" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="614.54" y="577" text-anchor="middle" font-size="14" fill="#34495e">100 km</text>
+        <line x1="744.43" y1="90" x2="744.43" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="744.43" y="577" text-anchor="middle" font-size="14" fill="#34495e">125 km</text>
+        <line x1="874.32" y1="90" x2="874.32" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="874.32" y="577" text-anchor="middle" font-size="14" fill="#34495e">150 km</text>
+        <line x1="1004.20" y1="90" x2="1004.20" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="1004.20" y="577" text-anchor="middle" font-size="14" fill="#34495e">175 km</text>
+        <line x1="1134.09" y1="90" x2="1134.09" y2="550" stroke="#edf1f3" stroke-width="1" />
+        <text x="1134.09" y="577" text-anchor="middle" font-size="14" fill="#34495e">200 km</text>
+        <line x1="95" y1="550" x2="1145" y2="550" stroke="#17202a" stroke-width="2" />
+        <line x1="95" y1="550" x2="95" y2="90" stroke="#17202a" stroke-width="2" />
+        <text x="620.0" y="620" text-anchor="middle" font-size="17" font-weight="bold" fill="#17202a">Distancia desde la salida</text>
+        <text x="28" y="320.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#17202a" transform="rotate(-90 28 320.0)">Altitud</text>
+    </g>
+    <polygon points="95.00,550.00 95.00,535.54 262.81,282.54 354.77,405.43 575.06,216.17 614.54,234.57 874.32,300.29 958.48,334.46 1145.00,276.63 1145.00,550.00" fill="#d5ead8" stroke="none" opacity="0.85" />
+    <polyline points="95.00,535.54 262.81,282.54 354.77,405.43 575.06,216.17 614.54,234.57 874.32,300.29 958.48,334.46 1145.00,276.63" fill="none" stroke="#1b5e20" stroke-width="4" stroke-linejoin="round" />
+    <g id="puntos">
+        <line x1="95.00" y1="535.54" x2="95.00" y2="550" stroke="#d7191c" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="95.00" cy="535.54" r="7" fill="#d7191c" stroke="#ffffff" stroke-width="2" />
+        <text x="95.00" y="511.54" text-anchor="middle" font-size="12" font-weight="bold" fill="#d7191c">Mónaco | 0 km | 22 m</text>
+        <line x1="262.81" y1="282.54" x2="262.81" y2="550" stroke="#1a9641" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="262.81" cy="282.54" r="7" fill="#1a9641" stroke="#ffffff" stroke-width="2" />
+        <text x="262.81" y="320.54" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a9641">Alto Châteauneuf-Grasse | 32.3 km | 407 m</text>
+        <line x1="354.77" y1="405.43" x2="354.77" y2="550" stroke="#f4d03f" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="354.77" cy="405.43" r="7" fill="#f4d03f" stroke="#ffffff" stroke-width="2" />
+        <text x="354.77" y="381.43" text-anchor="middle" font-size="12" font-weight="bold" fill="#f4d03f">Punto anonimo 1 | 50 km | 220 m</text>
+        <line x1="575.06" y1="216.17" x2="575.06" y2="550" stroke="#1a9641" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="575.06" cy="216.17" r="7" fill="#1a9641" stroke="#ffffff" stroke-width="2" />
+        <text x="575.06" y="254.17" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a9641">Col de Saint-Andrieu | 92.4 km | 508 m</text>
+        <line x1="614.54" y1="234.57" x2="614.54" y2="550" stroke="#f4d03f" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="614.54" cy="234.57" r="7" fill="#f4d03f" stroke="#ffffff" stroke-width="2" />
+        <text x="614.54" y="210.57" text-anchor="middle" font-size="12" font-weight="bold" fill="#f4d03f">Punto anonimo 2 | 100 km | 480 m</text>
+        <line x1="874.32" y1="300.29" x2="874.32" y2="550" stroke="#f4d03f" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="874.32" cy="300.29" r="7" fill="#f4d03f" stroke="#ffffff" stroke-width="2" />
+        <text x="874.32" y="338.29" text-anchor="middle" font-size="12" font-weight="bold" fill="#f4d03f">Punto anonimo 3 | 150 km | 380 m</text>
+        <line x1="958.48" y1="334.46" x2="958.48" y2="550" stroke="#2c7bb6" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="958.48" cy="334.46" r="7" fill="#2c7bb6" stroke="#ffffff" stroke-width="2" />
+        <text x="958.48" y="310.46" text-anchor="middle" font-size="12" font-weight="bold" fill="#2c7bb6">Gréoux-les-Bains | 166.2 km | 328 m</text>
+        <line x1="1145.00" y1="276.63" x2="1145.00" y2="550" stroke="#d7191c" stroke-width="1.2" stroke-dasharray="5,5" opacity="0.7" />
+        <circle cx="1145.00" cy="276.63" r="7" fill="#d7191c" stroke="#ffffff" stroke-width="2" />
+        <text x="1145.00" y="314.63" text-anchor="middle" font-size="12" font-weight="bold" fill="#d7191c">Manosque | 202.1 km | 416 m</text>
+    </g>
+    <g id="leyenda">
+        <circle cx="700" cy="55" r="6" fill="#d7191c" />
+        <text x="711" y="60" font-size="12" fill="#17202a">Salida y meta</text>
+        <circle cx="820" cy="55" r="6" fill="#1a9641" />
+        <text x="831" y="60" font-size="12" fill="#17202a">Puertos</text>
+        <circle cx="940" cy="55" r="6" fill="#2c7bb6" />
+        <text x="951" y="60" font-size="12" fill="#17202a">Sprint</text>
+        <circle cx="1060" cy="55" r="6" fill="#f4d03f" />
+        <text x="1071" y="60" font-size="12" fill="#17202a">Puntos anonimos</text>
+    </g>
+</svg>

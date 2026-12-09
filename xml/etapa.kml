@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+    <Document>
+        <name>Mónaco - Manosque</name>
+        <description>Planimetría generada desde etapaEsquema.xml mediante XPath</description>
+        <Style id="rojo">
+            <IconStyle>
+                <color>ff0000ff</color>
+                <scale>1.2</scale>
+                <Icon>
+                    <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle>
+                <color>ff0000ff</color>
+                <scale>0.9</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="verde">
+            <IconStyle>
+                <color>ff00ff00</color>
+                <scale>1.2</scale>
+                <Icon>
+                    <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle>
+                <color>ff00ff00</color>
+                <scale>0.9</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="azul">
+            <IconStyle>
+                <color>ffff0000</color>
+                <scale>1.2</scale>
+                <Icon>
+                    <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle>
+                <color>ffff0000</color>
+                <scale>0.9</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="amarillo">
+            <IconStyle>
+                <color>ff00ffff</color>
+                <scale>1.2</scale>
+                <Icon>
+                    <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle>
+                <color>ff00ffff</color>
+                <scale>0.9</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="recorrido">
+            <LineStyle>
+                <color>ff202020</color>
+                <width>4</width>
+            </LineStyle>
+        </Style>
+        <Placemark>
+            <name>Salida: Mónaco</name>
+            <description>Punto de salida de la etapa</description>
+            <styleUrl>#rojo</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>7.422750,43.732417,22</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>Alto Châteauneuf-Grasse</name>
+            <description>Puerto 3a. Distancia desde la salida: 32.3 km</description>
+            <styleUrl>#verde</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>6.975600,43.675800,407</coordinates>
+            </Point>
+        </Placemark>
+		<Placemark>
+            <name>Punto anónimo 1</name>
+            <description>Distancia desde la salida: 50 km</description>
+            <styleUrl>#amarillo</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>6.80,43.75,220</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Col de Saint-Andrieu</name>
+            <description>Puerto 3a. Distancia desde la salida: 92.4 km</description>
+            <styleUrl>#verde</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>6.474500,43.588600,508</coordinates>
+            </Point>
+        </Placemark>
+   
+        <Placemark>
+            <name>Punto anónimo 2</name>
+            <description>Distancia desde la salida: 100 km</description>
+            <styleUrl>#amarillo</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>6.40,43.84,480</coordinates>
+            </Point>
+        </Placemark>
+		<Placemark>
+            <name>Punto anónimo 3</name>
+            <description>Distancia desde la salida: 150 km</description>
+            <styleUrl>#amarillo</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>5.95,43.88,380</coordinates>
+            </Point>
+        </Placemark>
+		<Placemark>
+            <name>Gréoux-les-Bains</name>
+            <description>Sprint intermedio_bonificado. Distancia desde la salida: 166.2 km</description>
+            <styleUrl>#azul</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>5.883510,43.758440,328</coordinates>
+            </Point>
+        </Placemark>
+        
+		<Placemark>
+            <name>Meta: Manosque</name>
+            <description>Punto de llegada de la etapa</description>
+            <styleUrl>#rojo</styleUrl>
+            <Point>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>5.779167,43.839694,416</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Recorrido de la etapa 2</name>
+            <styleUrl>#recorrido</styleUrl>
+            <LineString>
+                <tessellate>1</tessellate>
+                <altitudeMode>absolute</altitudeMode>
+                <coordinates>7.422750,43.732417,22
+6.975600,43.675800,407
+6.80,43.75,220
+6.474500,43.588600,508
+6.40,43.84,480
+5.95,43.88,380
+5.883510,43.758440,328
+5.779167,43.839694,416</coordinates>
+            </LineString>
+        </Placemark>
+    </Document>
+</kml>

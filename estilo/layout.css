@@ -1,0 +1,352 @@
+/* ****************************************/
+/*             LaVuelta2026               */
+/*          Estilos de layout             */
+/* ****************************************/
+/*    DATOS ESTUDIANTE                    */
+/* ---------------------------------------*/
+/*  Nombre y Apellidos: Roberto Balbin    */
+/*  Correo electrónico (uniovi): uo66466@uniovi.es */
+/*  Grupo de laboratorio:                 */
+/* ****************************************/
+
+
+/* ======================================== */
+/*              MULTIMEDIA                  */
+/* ======================================== */
+
+/* Especificidad: 011 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 012 */
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 012 */
+section:has(picture) > picture {
+    order: 1;
+}
+
+/* Especificidad: 012 */
+section:has(picture) > ul {
+    order: 2;
+    list-style: none;
+}
+
+
+/* ======================================== */
+/*                 VÍDEO                    */
+/* ======================================== */
+
+/* Especificidad: 011 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* ======================================== */
+/*                ARTÍCULOS                 */
+/* ======================================== */
+
+/* Especificidad: 011 */
+section:has(article) {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 012, 012 */
+section:has(article) > h2,
+section:has(article) > h3 {
+    grid-column: 1 / -1;
+}
+
+
+/* ======================================== */
+/*          DISTRIBUCIÓN GENERAL            */
+/* ======================================== */
+
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* Especificidad: 001 */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+
+    grid-template-rows:
+        auto
+        auto
+        auto
+        1fr
+        auto;
+}
+
+/* Especificidad: 001 */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+/* Especificidad: 002 */
+header nav {
+    display: flex;
+}
+
+/* Especificidad: 002 */
+header + nav {
+    grid-area: migas;
+}
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+    min-width: 0;
+}
+
+/* Especificidad: 001 */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1em;
+}
+
+
+/* ======================================== */
+/*             PRÁCTICA 11                  */
+/*              HERRAMIENTAS                */
+/* ======================================== */
+
+/* Especificidad: 011 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    flex-direction: row;
+    justify-self: end;
+}
+
+/* Especificidad: 001 */
+search {
+    display: flex;
+    align-items: center;
+    padding: 0.5em 1em;
+    margin: 0;
+    border-bottom: 0.1em solid;
+}
+
+/* Especificidad: 002 */
+search img {
+    max-width: 2em;
+    height: auto;
+}
+
+
+/* ======================================== */
+/*               CARRUSEL                   */
+/* ======================================== */
+
+/* Especificidad: 003 */
+article h2 + img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+}
+
+
+/* ======================================== */
+/*                NOTICIAS                  */
+/* ======================================== */
+
+/* Especificidad: 002 */
+main article {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Especificidad: 003 */
+main article img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Especificidad: 003, 003 */
+main article p,
+main article a {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+
+/* ======================================== */
+/*              MAPA DINÁMICO               */
+/* ======================================== */
+
+/* Especificidad: 100 */
+#mapa {
+    width: 100%;
+    height: 30em;
+    box-sizing: border-box;
+}
+
+/*
+ * Las teselas de Leaflet deben conservar
+ * sus dimensiones originales.
+ */
+
+/* Especificidad: 101 */
+#mapa img {
+    max-width: none;
+}
+
+
+/* ======================================== */
+/*                 TABLET                   */
+/* ======================================== */
+
+@media screen and (max-width: 1024px) {
+
+    /* Especificidad: 011 */
+    section:has(article) {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    /* Especificidad: 001 */
+    header {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 011 */
+    div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+    }
+
+    /* Especificidad: 002 */
+    header + nav {
+        display: none;
+    }
+}
+
+
+/* ======================================== */
+/*                 MÓVIL                    */
+/* ======================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Especificidad: 011 */
+    section:has(article) {
+        grid-template-columns: 1fr;
+    }
+
+    /* Especificidad: 001 */
+    header {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 011 */
+    div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block;
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: none;
+    }
+
+    /* Especificidad: 012 */
+    header nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+        width: 100%;
+        align-items: center;
+    }
+
+    /* Especificidad: 002 */
+    header + nav {
+        display: none;
+    }
+
+    /* Especificidad: 001, 001 */
+    video,
+    audio {
+        max-width: 100%;
+    }
+
+    /*
+     * Imágenes adaptables excepto las teselas
+     * utilizadas internamente por Leaflet.
+     */
+
+    /* Especificidad: 012 */
+    main img:not(.leaflet-tile) {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /*
+     * Carrusel adaptable.
+     * Selector requerido para la imagen del carrusel.
+     */
+
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 100 */
+    #mapa {
+        width: 100%;
+        height: 25em;
+    }
+
+    /*
+     * Leaflet debe mantener el tamaño
+     * original de sus teselas.
+     */
+
+    /* Especificidad: 101 */
+    #mapa img {
+        max-width: none;
+    }
+}

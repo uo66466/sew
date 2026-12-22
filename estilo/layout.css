@@ -2,7 +2,6 @@
 /*             LaVuelta2026               */
 /*          Estilos de layout             */
 /* ****************************************/
-/*    DATOS ESTUDIANTE                    */
 /* ---------------------------------------*/
 /*  Nombre y Apellidos: Roberto Balbin    */
 /*  Correo electrónico (uniovi): uo66466@uniovi.es */
@@ -71,8 +70,7 @@ section:has(article) > h3 {
 
 
 /* ======================================== */
-/*          DISTRIBUCIÓN GENERAL            */
-/* ======================================== */
+/*          GENERAL            */
 
 /* Especificidad: 002 */
 header > button {
@@ -112,6 +110,7 @@ header {
 /* Especificidad: 002 */
 header nav {
     display: flex;
+	gap:0.5em;
 }
 
 /* Especificidad: 002 */
@@ -137,7 +136,6 @@ footer {
 
 /* ======================================== */
 /*             PRÁCTICA 11                  */
-/*              HERRAMIENTAS                */
 /* ======================================== */
 
 /* Especificidad: 011 */
@@ -204,7 +202,7 @@ main article a {
 
 
 /* ======================================== */
-/*              MAPA DINÁMICO               */
+/*              MAPA			            */
 /* ======================================== */
 
 /* Especificidad: 100 */
@@ -214,10 +212,6 @@ main article a {
     box-sizing: border-box;
 }
 
-/*
- * Las teselas de Leaflet deben conservar
- * sus dimensiones originales.
- */
 
 /* Especificidad: 101 */
 #mapa img {
